@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">回到上一个 App</string>
+    <string name="module_desc">切换 App 后，在状态栏左上角显示「‹ 上一个 App」胶囊，点击即可跳回（HyperOS 3 / Android 16）。</string>
+    <string-array name="xposedscope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>

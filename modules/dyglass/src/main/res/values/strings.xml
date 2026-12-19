@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">抖音液态玻璃</string>
+    <string name="module_desc">抖音底部导航栏透明玻璃效果：容器裁圆角、背景全透明、下层内容实时高斯模糊（RenderEffect），类似酷安液态玻璃。</string>
+    <string-array name="xposedscope">
+        <item>com.ss.android.ugc.aweme</item>
+    </string-array>
+</resources>

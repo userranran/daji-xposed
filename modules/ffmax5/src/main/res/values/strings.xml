@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小窗上限 5 个</string>
+    <string name="module_desc">把系统的小窗（Freeform）同时打开上限从 2 改成 5（hook MiuiFreeFormStackDisplayStrategy.getMaxMiuiFreeFormStackCount）。</string>
+    <string-array name="xposedscope">
+        <item>system</item>
+    </string-array>
+</resources>

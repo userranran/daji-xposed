@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵动岛点击</string>
+    <string name="module_desc">调整状态栏灵动岛手势：单击直接进入 App，长按展开灵动岛（HyperOS 3 / Android 16）。</string>
+    <string-array name="xposedscope">
+        <item>com.android.systemui</item>
+        <item>tv.danmaku.bili</item>
+    </string-array>
+</resources>
