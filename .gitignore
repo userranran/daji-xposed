@@ -1,5 +1,4 @@
 # 构建产物
-modules/*/build/
 *.apk
 *.idsig
 
@@ -14,3 +13,6 @@ modules/*/build/
 *.iml
 .vscode/
 .DS_Store
+
+# 构建中间目录
+modules/*/build/
